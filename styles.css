@@ -183,6 +183,25 @@ main {
 }
 .quiz .quiz-body { padding: 0 14px 12px; }
 
+.exercise {
+  margin: 14px 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+}
+.exercise-stem { padding: 12px 14px 4px; }
+.exercise-stem > :first-child { margin-top: 0; }
+.explain { border-top: 1px dashed var(--line); background: #f7faf8; }
+.explain summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  color: var(--brand);
+  font-weight: 700;
+}
+.explain-body { padding: 0 14px 12px; }
+.explain-body > :first-child { margin-top: 0; }
+
 .pager {
   display: grid;
   grid-template-columns: 1fr 1fr;
