@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f4d3a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="考研学习" />
+  <title>考研学习</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" type="button" aria-label="打开目录">目录</button>
+    <div class="brand">
+      <strong>考研学习</strong>
+      <span id="crumb">数学二 · 408 · 英语二</span>
+    </div>
+    <button class="icon-btn" id="searchBtn" type="button" aria-label="搜索">搜索</button>
+  </header>
+
+  <aside class="drawer" id="drawer" hidden>
+    <div class="drawer-head">
+      <strong>学习目录</strong>
+      <button class="text-btn" id="closeDrawer" type="button">关闭</button>
+    </div>
+    <nav id="drawerNav"></nav>
+  </aside>
+  <div class="mask" id="mask" hidden></div>
+
+  <main id="app"></main>
+
+  <nav class="tabbar">
+    <a href="#/" data-tab="home">首页</a>
+    <a href="#/toc" data-tab="toc">目录</a>
+    <a href="#/search" data-tab="search">搜索</a>
+    <a href="#/progress" data-tab="progress">进度</a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
