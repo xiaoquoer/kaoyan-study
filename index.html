@@ -31,14 +31,27 @@
   <div class="mask" id="mask" hidden></div>
 
   <main id="app"></main>
+  <div id="glossTip" class="gloss-tip" hidden>
+    <div id="glossDetail" class="gloss-detail"></div>
+  </div>
+  <div id="parseMask" class="parse-mask" hidden></div>
+  <section id="parseModal" class="parse-modal" hidden>
+    <div class="parse-head">
+      <strong>长难句解析</strong>
+      <button type="button" id="parseClose">关闭</button>
+    </div>
+    <div id="parseBody" class="parse-body"></div>
+  </section>
 
   <nav class="tabbar">
     <a href="#/" data-tab="home">首页</a>
+    <a href="#/words" data-tab="words">单词</a>
     <a href="#/toc" data-tab="toc">目录</a>
     <a href="#/search" data-tab="search">搜索</a>
     <a href="#/progress" data-tab="progress">进度</a>
   </nav>
 
+  <script src="parse-sentence.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
